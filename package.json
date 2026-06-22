@@ -1,0 +1,29 @@
+{
+  "name": "cli-homework",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "bin": {
+    "todo-cli": "todo-cli.js",
+    "weather-cli": "weather-cli.js"
+  },
+  "scripts": {
+    "start": "node todo-cli.js"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^14.0.3"
+  },
+  "description": "",
+  "main": "todo-clii.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gnakh3/backend12.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gnakh3/backend12/issues"
+  },
+  "homepage": "https://github.com/gnakh3/backend12#readme"
+}
